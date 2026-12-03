@@ -111,7 +111,7 @@
             "temperature_sensor SoC",
             "temperature_sensor chamber"
           ],
-          "timestamp": "2026-12-03T20:37:05Z"
+          "timestamp": "2026-12-03T20:38:04Z"
         },
         "optional": []
       },
@@ -119,6 +119,7 @@
         "bed": "heater_bed",
         "hotend": "extruder"
       },
+      "hostname": "voron",
       "leds": {
         "auto_paired_bases": [
           "SET_LOGO_LEDS",
@@ -195,6 +196,7 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "printer_name": "voron",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
