@@ -208,5 +208,6 @@
   "telemetry_enabled": false,
   "theme": {
     "preset": 0
-  }
+  },
+  "wifi_expected": false
 }
